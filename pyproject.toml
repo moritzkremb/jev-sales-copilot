@@ -10,6 +10,7 @@ dependencies = [
     "typesafe-sdk>=0.6.0",
     "uvicorn[standard]>=0.53.0",
     "websockets>=17.1",
+    "certifi>=2026.10.18",
 ]
 
 [dependency-groups]
